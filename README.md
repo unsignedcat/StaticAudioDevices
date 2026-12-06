@@ -1,10 +1,9 @@
 # StaticAudioDevices
-<a href='https://ko-fi.com/i5ucc' target='_blank'><img height='35' style='border:0px;height:25px;' src='https://github.com/user-attachments/assets/8e34a7ee-641a-4bce-ab72-b6b647eb892d' border='0' alt='Buy Me a Coffee at ko-fi.com' />
 
 A Windows utility that monitors and maintains your default audio device settings.
 
 # Installation
-1. Download the [latest release](https://github.com/I5UCC/StaticAudioDevices/releases/latest)
+1. Download the [latest release](https://github.com/unsignedcat/StaticAudioDevices/releases/latest)
 2. Place `StaticAudioDevices.exe` in `shell:startup` or place it somewhere else and create a scheduled task for it.
 3. Set your devices how you want them to stay before first launching `StaticAudioDevices.exe`
 4. Run it once.
